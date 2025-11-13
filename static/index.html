@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head><title>CSV to Chart</title></head>
+<body style="font-family: sans-serif; max-width: 600px; margin: 40px auto; padding: 20px;">
+  <h1>CSV to Chart API</h1>
+  <p>Paste CSV → Get Chart Image</p>
+  
+  <h3>Signup</h3>
+  <form action="/signup" method="post">
+    <input type="email" name="email" placeholder="you@example.com" required>
+    <input type="password" name="password" placeholder="password" required>
+    <button type="submit">Sign Up</button>
+  </form>
+
+  <h3>Login</h3>
+  <form action="/login" method="post">
+    <input type="email" name="email" required>
+    <input type="password" name="password" required>
+    <button type="submit">Login</button>
+  </form>
+
+  <h3>Generate Chart (after login)</h3>
+  <form action="/chart" method="post">
+    <textarea name="csv_data" placeholder="Month,Sales\nJan,100\nFeb,200" style="width:100%; height:100px;" required></textarea><br>
+    <select name="chart_type">
+      <option value="bar">Bar</option>
+      <option value="line">Line</option>
+      <option value="pie">Pie</option>
+    </select>
+    <button type="submit">Generate Chart</button>
+  </form>
+
+  <p><strong>Free:</strong> 10 charts/day</p>
+  <p><a href="https://buy.stripe.com/test_00w9AM6MHbid4dJ3kq2Fa00" target="_blank">Upgrade to Pro ($5/mo → 1,000 charts)</a></p>
+</body>
+</html>
