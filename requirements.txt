@@ -4,3 +4,4 @@ pandas
 matplotlib
 python-jose[cryptography]
 python-multipart
+PyJWT
